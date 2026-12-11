@@ -1,0 +1,45 @@
+Package: distlearn
+Type: Package
+Title: Distributional Learning: Predict Whole Distributions from Predictors
+Version: 0.1.0
+Authors@R: c(
+    person(
+      "Vincenzo", "Coia",
+      email = "vincenzo.coia@gmail.com",
+      role = c("aut", "cre", "cph")
+    )
+  )
+Description: Fits models that predict the whole probability distribution of a
+  response from its predictors, as distribution objects that work with the
+  probaverse. Learners include quantile regression forests and local linear
+  quantile regression, and a prediction can be given a generalised Pareto
+  tail. Joint models of a response and its drivers, built from a learner or
+  from a vine copula, answer the same queries: conditional exceedance
+  probabilities, return levels, and the likeliest drivers behind an event.
+License: MIT + file LICENSE
+Depends:
+    R (>= 4.4.0)
+Imports:
+    checkmate,
+    distionary (>= 0.2.0),
+    distplyr (>= 0.3.0),
+    dplyr,
+    famish,
+    grDevices,
+    quantregForest,
+    rlang,
+    rvinecopulib,
+    stats,
+    tibble,
+    tidyr,
+    tidyselect,
+    utils,
+    vctrs
+Suggests:
+    testthat (>= 3.0.0)
+Config/testthat/edition: 3
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 7.3.3
+URL: https://github.com/C2E-Lab/distlearn
+BugReports: https://github.com/C2E-Lab/distlearn/issues
